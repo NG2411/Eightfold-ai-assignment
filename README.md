@@ -190,6 +190,3 @@ Under time pressure, these assignment options were **not** implemented:
 - UI (CLI only)
 - Fixing all file-discovery edge cases (e.g. lone `.txt` misclassified as notes)
 
-## Design document
-
-Stage 1 one-page design PDF submitted separately per assignment instructions (`<YourFullName>_<YourEmail>_Eightfold.pdf`).
