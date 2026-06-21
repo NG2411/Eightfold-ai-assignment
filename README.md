@@ -25,9 +25,8 @@ discover inputs → extract (per source) → normalize → merge → validate �
 - **Project** — Reshape the internal canonical record via runtime config (`configs/default.json` or `configs/slim.json`) without code changes.
 
 ## Setup
-
+CLone this repository 
 ```bash
-cd candidate-transformer
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
