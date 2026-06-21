@@ -1,6 +1,6 @@
 # Multi-Source Candidate Data Transformer
 
-Eightfold take-home assignment — turns messy candidate inputs from several sources into **one canonical profile per candidate**: fixed fields, normalized formats, deduplicated values, provenance on every field, and per-field confidence. Wrong-but-confident is treated as worse than honestly empty.
+Eightfold AIs take-home assignment — turns messy candidate inputs from several sources into **one canonical profile per candidate**: fixed fields, normalized formats, deduplicated values, provenance on every field, and per-field confidence. Wrong-but-confident is treated as worse than honestly empty.
 
 ## Sources handled
 
