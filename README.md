@@ -179,14 +179,3 @@ Unknown ATS column names (e.g. `mobile`, `contact_email`, `yrs_exp`) are mapped 
 - Phone normalization uses the merged profile's country (e.g. `IN` for India) to parse local formats like `07058932265` → `+917058932265`.
 - Same inputs → same output (deterministic merge and inference; LLM temperature kept low).
 
-## Deliberately descoped
-
-Under time pressure, these assignment options were **not** implemented:
-
-- Recruiter **CSV** export source
-- **LinkedIn** profile scraping/API
-- Per-vendor ATS registry files (single accumulating registry is used instead)
-- Automatic retry/backoff on Gemini 429 in bulk runs
-- UI (CLI only)
-- Fixing all file-discovery edge cases (e.g. lone `.txt` misclassified as notes)
-
