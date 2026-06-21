@@ -1,0 +1,21 @@
+# Core data modeling / validation
+pydantic>=2.6
+
+# Unstructured extraction
+pdfplumber>=0.11        # resume PDF text extraction
+
+# Normalization
+phonenumbers>=8.13       # phone -> E.164
+pycountry>=23.12         # country -> ISO-3166 alpha-2
+python-dateutil>=2.9     # flexible date parsing -> YYYY-MM
+rapidfuzz>=3.0           # skill name fuzzy matching
+
+# LLM-assisted extraction (unstructured sources)
+google-genai>=1.0
+
+# GitHub public REST API (profile + repos)
+requests>=2.31
+
+# CLI
+click>=8.1
+

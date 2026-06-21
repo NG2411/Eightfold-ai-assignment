@@ -1,0 +1,23 @@
+Recruiter screen — Marcus Chen — 2025-10-18
+
+Spoke with Marcus for 30 min. Currently at Stripe on payments infra team (matches ATS).
+Wants a platform role with more ownership — not purely motivated by comp.
+
+Contact: marcus.chen@outlook.com | +1 415-555-0198
+GitHub: github.com/mchen-backend (active — Go and Python repos)
+
+Strengths called out:
+- Built Kafka-based event pipeline handling ~40k msgs/sec at Stripe
+- Comfortable with PostgreSQL tuning and AWS (ECS, RDS)
+- Clear communicator; explained tradeoffs on idempotency vs latency well
+
+Concerns / flags:
+- Notice period ~3 weeks
+- Slightly light on frontend — fine for backend slate
+- Asked about on-call rotation; wants max 1 week per month
+
+Skills confirmed in conversation: Python, Go, Kafka, PostgreSQL, AWS.
+Also mentioned Redis and gRPC in passing — not on resume section but real usage.
+
+Recommendation: move to hiring manager screen. Target level: Senior (L5 equivalent).
+Salary expectation band: $185–205k base (verbal, non-binding).
